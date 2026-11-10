@@ -6,7 +6,7 @@ Backend Developer focused on Java, building organized and reusable applications 
 
 ## Languages and Technologies
 
-<img src="https://skillicons.dev/icons?i=html,css,js,java,spring,cs,python,mysql" />
+<img src="https://skillicons.dev/icons?i=java,spring,python,docker,postgres" />
 
 ## Contact
 
