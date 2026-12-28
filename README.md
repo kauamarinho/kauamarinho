@@ -22,7 +22,7 @@ Systems Analysis and Development student focused on **backend development with J
 | [RSS Aggregator](https://github.com/lucasmarujo/rss-agregator) | News aggregator that groups and scores tech stories by topic, in progress | Rust, Axum, SQLite, TypeScript |
 | [Bicycle Rental System](https://github.com/kauamarinho/bicycle-rental-system) | REST API for bike reservations, rentals and payments | Java, Spring Boot, Spring Security, JWT, PostgreSQL |
 | [Employee Management System](https://github.com/kauamarinho/employee-management-system) | Console app for employee records and payroll | Java, Maven, JUnit 5, layered architecture |
-| [RestLab](https://github.com/kauamarinho/RestLab) | Library management API, in progress | Java, Spring Boot, Spring Data JPA, H2 |
+| [BiblioLab](https://github.com/kauamarinho/RestLab) | Library management API, in progress | Java, Spring Boot, Spring Data JPA, H2 |
 
 ## Skills
 
